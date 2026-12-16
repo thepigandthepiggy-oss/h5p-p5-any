@@ -1,0 +1,424 @@
+{
+ "introPage": {
+  "showIntroPage": true,
+  "title": "分數小測驗（四年級）",
+  "introduction": "<p>共 5 題，答對的題目，右邊的 p5.js 畫面會畫出分數的圖。</p>",
+  "startButtonText": "開始作答"
+ },
+ "progressType": "dots",
+ "passPercentage": 60,
+ "disableBackwardsNavigation": false,
+ "randomQuestions": false,
+ "questions": [
+  {
+   "library": "H5P.TrueFalse 1.8",
+   "params": {
+    "question": "<p>1/4 比 1/2 大。</p>",
+    "correct": "false",
+    "behaviour": {
+     "enableRetry": true,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "feedbackOnCorrect": "把一個圓平分成 4 份取 1 份，比平分成 2 份取 1 份還小，所以 1/4 比 1/2 小。",
+     "feedbackOnWrong": "把一個圓平分成 4 份取 1 份，比平分成 2 份取 1 份還小，所以 1/4 比 1/2 小。"
+    },
+    "l10n": {
+     "trueText": "對",
+     "falseText": "錯",
+     "score": "得分 @score / @total",
+     "checkAnswer": "檢查答案",
+     "submitAnswer": "送出",
+     "showSolutionButton": "看解答",
+     "tryAgain": "再試一次",
+     "wrongAnswerMessage": "答錯了",
+     "correctAnswerMessage": "答對了！",
+     "scoreBarLabel": "得分 :num / :total"
+    }
+   },
+   "subContentId": "286649b1-20b4-51fd-baf0-3b53ecf4844b",
+   "metadata": {
+    "contentType": "True/False Question",
+    "license": "U",
+    "title": "1/4 比 1/2 大。"
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "params": {
+    "question": "<p>一個披薩平分成 8 片，小明吃了 3 片，他吃了這個披薩的幾分之幾？</p>",
+    "answers": [
+     {
+      "text": "<div>3/8</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>答對了！</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>8/3</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>分母是平分的總份數 8，分子是吃掉的份數 3，所以是 3/8。</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>5/8</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>分母是平分的總份數 8，分子是吃掉的份數 3，所以是 3/8。</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>3/5</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>分母是平分的總份數 8，分子是吃掉的份數 3，所以是 3/8。</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": true,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查答案",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看解答",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "錯誤答案",
+     "correctAnswer": "正確答案",
+     "shouldCheck": "應該勾選",
+     "shouldNotCheck": "不應勾選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "看解答",
+     "a11yRetry": "再試一次"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100,
+      "feedback": ""
+     }
+    ]
+   },
+   "subContentId": "a01112ff-ead0-52fd-99e2-869b87beacc5",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "一個披薩平分成 8 片，小明吃了 3 片，他吃了這個披薩的幾分之幾？"
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "params": {
+    "question": "<p>5/4 化成帶分數是多少？</p>",
+    "answers": [
+     {
+      "text": "<div>1又1/4</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>答對了！</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>1又4/5</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>5 ÷ 4 = 1 … 1，所以是 1 又 1/4。</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>2又1/4</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>5 ÷ 4 = 1 … 1，所以是 1 又 1/4。</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>5又1/4</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>5 ÷ 4 = 1 … 1，所以是 1 又 1/4。</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": true,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查答案",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看解答",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "錯誤答案",
+     "correctAnswer": "正確答案",
+     "shouldCheck": "應該勾選",
+     "shouldNotCheck": "不應勾選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "看解答",
+     "a11yRetry": "再試一次"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100,
+      "feedback": ""
+     }
+    ]
+   },
+   "subContentId": "5410b416-c1d7-58c5-bf7b-f17f7a488118",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "5/4 化成帶分數是多少？"
+   }
+  },
+  {
+   "library": "H5P.Blanks 1.14",
+   "params": {
+    "questions": [
+     "<p>2/6 = *1*/3</p>"
+    ],
+    "showSolutions": "看答案",
+    "tryAgain": "再試一次",
+    "text": "<p>請填入適當的數字。</p>",
+    "checkAnswer": "檢查",
+    "notFilledOut": "請填完所有空格",
+    "behaviour": {
+     "enableSolutionsButton": true,
+     "autoCheck": false,
+     "caseSensitive": false,
+     "showSolutionsRequiresInput": true,
+     "separateLines": false,
+     "enableRetry": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "acceptSpellingErrors": false,
+     "enableCheckButton": true
+    },
+    "answerIsCorrect": "&#039;:ans&#039; is correct",
+    "answerIsWrong": "&#039;:ans&#039; is wrong",
+    "answeredCorrectly": "Answered correctly",
+    "answeredIncorrectly": "Answered incorrectly",
+    "solutionLabel": "Correct answer:",
+    "inputLabel": "Blank input @num of @total",
+    "inputHasTipLabel": "Tip available",
+    "tipLabel": "Tip",
+    "confirmCheck": {
+     "header": "Finish ?",
+     "body": "Are you sure you wish to finish ?",
+     "cancelLabel": "Cancel",
+     "confirmLabel": "Finish"
+    },
+    "confirmRetry": {
+     "header": "Retry ?",
+     "body": "Are you sure you wish to retry ?",
+     "cancelLabel": "Cancel",
+     "confirmLabel": "Confirm"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100
+     }
+    ],
+    "scoreBarLabel": "You got :num out of :total points",
+    "media": {
+     "disableImageZooming": false
+    },
+    "submitAnswer": "Submit",
+    "a11yCheck": "Check the answers. The responses will be marked as correct, incorrect, or unanswered.",
+    "a11yShowSolution": "Show the solution. The task will be marked with its correct solution.",
+    "a11yRetry": "Retry the task. Reset all responses and start the task over again.",
+    "a11yCheckingModeHeader": "Checking mode"
+   },
+   "subContentId": "464b9350-a945-5632-b698-63dc3f129c51",
+   "metadata": {
+    "contentType": "Fill in the Blanks",
+    "license": "U",
+    "title": "2/6 = ?/3"
+   }
+  },
+  {
+   "library": "H5P.MultiChoice 1.16",
+   "params": {
+    "question": "<p>3/5 和 4/5 哪一個比較大？</p>",
+    "answers": [
+     {
+      "text": "<div>3/5</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>分母相同時，分子越大，分數越大，所以 4/5 比較大。</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>4/5</div>",
+      "correct": true,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>答對了！</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>一樣大</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>分母相同時，分子越大，分數越大，所以 4/5 比較大。</div>",
+       "notChosenFeedback": ""
+      }
+     },
+     {
+      "text": "<div>無法比較</div>",
+      "correct": false,
+      "tipsAndFeedback": {
+       "tip": "",
+       "chosenFeedback": "<div>分母相同時，分子越大，分數越大，所以 4/5 比較大。</div>",
+       "notChosenFeedback": ""
+      }
+     }
+    ],
+    "behaviour": {
+     "enableRetry": true,
+     "enableSolutionsButton": true,
+     "enableCheckButton": true,
+     "type": "auto",
+     "singlePoint": false,
+     "randomAnswers": false,
+     "showSolutionsRequiresInput": true,
+     "confirmCheckDialog": false,
+     "confirmRetryDialog": false,
+     "autoCheck": false,
+     "passPercentage": 100,
+     "showScorePoints": true
+    },
+    "UI": {
+     "checkAnswerButton": "檢查答案",
+     "submitAnswerButton": "送出",
+     "showSolutionButton": "看解答",
+     "tryAgainButton": "再試一次",
+     "tipsLabel": "提示",
+     "scoreBarLabel": "得分 :num / :total",
+     "tipAvailable": "有提示",
+     "feedbackAvailable": "有回饋",
+     "readFeedback": "閱讀回饋",
+     "wrongAnswer": "錯誤答案",
+     "correctAnswer": "正確答案",
+     "shouldCheck": "應該勾選",
+     "shouldNotCheck": "不應勾選",
+     "noInput": "請先作答",
+     "a11yCheck": "檢查答案",
+     "a11yShowSolution": "看解答",
+     "a11yRetry": "再試一次"
+    },
+    "overallFeedback": [
+     {
+      "from": 0,
+      "to": 100,
+      "feedback": ""
+     }
+    ]
+   },
+   "subContentId": "872dfa03-bec1-5442-8c50-bf4590f07d95",
+   "metadata": {
+    "contentType": "Multiple Choice",
+    "license": "U",
+    "title": "3/5 和 4/5 哪一個比較大？"
+   }
+  }
+ ],
+ "texts": {
+  "prevButton": "上一題",
+  "nextButton": "下一題",
+  "finishButton": "完成",
+  "submitButton": "送出",
+  "textualProgress": "第 @current 題，共 @total 題",
+  "jumpToQuestion": "第 %d 題，共 %total 題",
+  "questionLabel": "題目",
+  "readSpeakerProgress": "第 @current 題，共 @total 題",
+  "unansweredText": "未作答",
+  "answeredText": "已作答",
+  "currentQuestionText": "目前題目",
+  "navigationLabel": "題目"
+ },
+ "endGame": {
+  "showResultPage": true,
+  "showSolutionButton": true,
+  "showRetryButton": true,
+  "noResultMessage": "完成！",
+  "message": "你的成績：",
+  "scoreBarLabel": "得到 @finals 分，滿分 @totals",
+  "overallFeedback": [
+   {
+    "from": 0,
+    "to": 100,
+    "feedback": "得分 @score / @total"
+   }
+  ],
+  "solutionButtonText": "看答案",
+  "retryButtonText": "再試一次",
+  "finishButtonText": "完成",
+  "submitButtonText": "送出",
+  "showAnimations": false,
+  "skippable": false,
+  "skipButtonText": "略過影片"
+ },
+ "override": {
+  "checkButton": true
+ }
+}
