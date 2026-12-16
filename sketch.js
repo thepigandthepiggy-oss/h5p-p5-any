@@ -115,7 +115,7 @@ function drawFraction() {
       text(b.label, 30, y + bh + 3);
     });
   } else if (f.pie) {
-    const d = min(width - 60, bottom - top - 70, 170), cx = width / 2, cy = top + 40 + d / 2;
+    const d = min(width - 60, bottom - top - 70, 150), cx = width / 2, cy = top + 34 + d / 2;
     const p = f.pie;
     stroke(31, 59, 87); strokeWeight(1.5); fill(255); circle(cx, cy, d);
     const slice = TWO_PI / p.d;
