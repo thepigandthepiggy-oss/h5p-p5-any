@@ -6,7 +6,7 @@
 |---|---|
 | 作品網站（GitHub Pages） | https://thepigandthepiggy-oss.github.io/h5p-p5-any/ |
 | GitHub 原始碼 | https://github.com/thepigandthepiggy-oss/h5p-p5-any |
-| HackMD 筆記 | （待補） |
+| HackMD 筆記 | https://hackmd.io/0krdh_WSSEuSCtyRMbLs7Q |
 
 ## 一、我做了什麼
 我把 `h5p/main` 換成自己做的 H5P：**題組（Question Set）**，主題是四年級分數，共 5 題，混合三種題型：
